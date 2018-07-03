@@ -1,0 +1,14 @@
+- pay to sms pay to email
+- screenshots lock as in coinomi, "Storage in use"
+- this is something we must have http://status.ledger.fr/pages/5a4c9f706fbc5823d37bed62
+- price charts for coins (APK only)
+- balance chart (APK only)
+- newsfeed (APK only)
+- making APIs for ads (APK only)
+- ShapeShift integration
+- address shortcutter
+- successive addition of coins (TOP 100 coins + NEO, Cardano, Lisk tokens)
+- keystore json files for ETH and tokens
+- generating a wallet from a wallet and printing it as pdf, the solution is in the Trinity IOTA wallet
+- retailer mode, integration with exchangers
+
